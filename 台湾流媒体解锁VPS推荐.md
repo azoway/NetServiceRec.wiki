@@ -1,7 +1,8 @@
 DNS解锁台湾流媒体，无大陆优化，可使用Netflix解锁，可使用Disney解锁，可使用ChatGpt解锁
 DNS unlocks Taiwan streaming media, no mainland optimization, supports Netflix unlocking, supports Disney unlocking, supports ChatGPT unlocking.
 
-推荐个人使用以下2款套餐：
+推荐个人使用以下2款套餐：  
+```
 TWLite-Mini
 CPU 1核 ｜ 内存 2048 M
 硬盘 10 GB ｜ 带宽 1000M
@@ -21,8 +22,10 @@ IPv4 1个 ｜ IPv6 1个
 ¥43.74/月
 
 下单链接：https://akile.io/shop/server?type=traffic&areaId=6&nodeId=11&planId=828&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583
+```
 
 推挤团队使用以下套餐，原生解锁：
+```
 TW-Dynamic-1G
 CPU 2核 ｜ 内存 1024 M
 硬盘 20 GB ｜ 带宽 1000M
@@ -44,9 +47,11 @@ IPv4 1个 ｜ IPv6 1个
 ¥611.00/月
 
 下单链接：https://akile.io/shop/server?type=traffic&areaId=6&nodeId=21&planId=906&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583
+```
 
 
 购买VPS后设置DNS解锁：
+```
 【流媒体解锁dns设置】
 Default: 154.83.83.83
 HK: 154.83.83.84
@@ -58,6 +63,7 @@ UK: 154.83.83.89
 DE: 154.83.83.90
 默认可使用154.83.83.83
 如需更改为其他地区的Netflix/Disney等可选择其他DNS
+```
 
 【快捷设置dns】
 ```bash
