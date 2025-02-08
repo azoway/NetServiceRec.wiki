@@ -27,3 +27,15 @@ IPv4 1个 ｜ IPv6 1个
 
 下单链接：https://akile.io/shop/server?type=traffic&areaId=5&nodeId=25&planId=944&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583
 
+购买VPS后设置DNS解锁：  
+Default: 154.83.83.83  
+HK: 154.83.83.84  
+JP: 154.83.83.85   
+TW: 154.83.83.86  
+SG: 154.83.83.87  
+US: 154.83.83.88  
+UK: 154.83.83.89  
+DE: 154.83.83.90  
+默认可使用154.83.83.83  
+如需更改为其他地区的Netflix/Disney等可选择其他DNS  
+
