@@ -60,14 +60,14 @@ DE: 154.83.83.90
 如需更改为其他地区的Netflix/Disney等可选择其他DNS
 
 【快捷设置dns】
-'''bash
+```bash
 cp /etc/resolv.conf /etc/resolv.conf.bak && echo "nameserver 154.83.83.83" > /etc/resolv.conf
-'''
+```
 
 【流媒体解锁情况一键脚本】
  注意脚本结果仅供参考 以实际为准
-'''bash
+```bash
 bash <(curl -L -s https://github.com/1-stream/RegionRestrictionCheck/raw/main/check.sh) -M 4
-'''
+```
 
 
