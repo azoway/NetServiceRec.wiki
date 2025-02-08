@@ -11,7 +11,7 @@ CPU 1核 ｜ 内存 2048 M
 IPv4 1个 ｜ IPv6 1个
 ¥24.99/月
 
-下单链接：https://akile.io/shop/server?type=traffic&areaId=6&nodeId=11&planId=827&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583
+[下单链接](https://akile.io/shop/server?type=traffic&areaId=6&nodeId=11&planId=827&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
 TWLite-Starter
 CPU 1核 ｜ 内存 2048 M
