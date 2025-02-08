@@ -12,6 +12,7 @@
 - 付费的国内手机验证码平台每日更新号多，目前可以注册礼橙专车，拼多多，UBER优步，欧了约车，SoulAPP，58到家等大多数网站，可以接码成功后再付款购买号码
 
 2025 Recommended Paid SMS Activation Platforms in China:  
+China TikTok (Douyin) Registration Phone Number SMS Activation
 [Quick Registration Link for the Latest SMS Activation Platform](https://h5.haozhuma.cn/reg.html?action=azaszlbmzlas)
 
 Summary of Usage Issues:  
