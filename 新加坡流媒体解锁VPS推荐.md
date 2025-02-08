@@ -1,5 +1,5 @@
 新加坡VPS支持Netflix/Disney+/Youtube/ChatGPT/Abema/DMM等流媒体解锁
-Singapore servers support unlocking streaming services such as Netflix, Disney+, YouTube, ChatGPT, Abema, and DMM.
+Singapore vps servers support unlocking streaming services such as Netflix, Disney+, YouTube, ChatGPT, Abema, and DMM.
 
 个人使用推荐以下2款：  
 ```
@@ -39,7 +39,7 @@ DE: 154.83.83.90
 默认可使用154.83.83.83
 如需更改为其他地区的Netflix/Disney等可选择其他DNS
 
-####【快捷设置dns】
+快捷设置dns  
 ```bash
 cp /etc/resolv.conf /etc/resolv.conf.bak && echo "nameserver 154.83.83.83" > /etc/resolv.conf
 ```
