@@ -13,6 +13,7 @@
 
 
 2025 Recommended Paid SMS Activation Platforms in China:  
+China TikTok (Douyin) Registration Phone Number SMS Activation
 [Quick Registration Link for the Latest SMS Activation Platform](http://h5.yezi66.net:90/invite/9607189)
 
 Summary of Usage Issues:  
