@@ -1,7 +1,7 @@
 DNS解锁台湾流媒体，无大陆优化，可使用Netflix解锁，可使用Disney解锁，可使用ChatGpt解锁
 DNS unlocks Taiwan streaming media, no mainland optimization, supports Netflix unlocking, supports Disney unlocking, supports ChatGPT unlocking.
 
-推荐个人使用以下2款套餐：  
+推荐个人使用以下3款套餐：  
 ```
 TWLite-Mini
 CPU 1核 ｜ 内存 2048 M
@@ -13,6 +13,18 @@ IPv4 1个 ｜ IPv6 1个
 ```
 
 下单链接：https://akile.io/shop/server?type=traffic&areaId=6&nodeId=11&planId=827&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583
+
+```
+TWLite-One
+CPU 1核 ｜ 内存 1024 M
+硬盘 5 GB ｜ 带宽 500M
+1000G/月 ｜ 超出限速共享10Mbps
+重置流量 ¥7.00
+IPv4 1个 ｜ IPv6 0个
+¥14.88/月
+```
+
+下单链接：https://acck.io/shop/server?type=traffic&areaId=3&nodeId=5&planId=50&aff_code=ea428d86-959e-4efc-8888-8a7eeab51e52
 
 ```
 TWLite-Starter
