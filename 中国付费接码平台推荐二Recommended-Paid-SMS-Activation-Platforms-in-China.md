@@ -8,6 +8,8 @@
 - 实名卡在线时间；24小时在线一天，下卡，永久消失
 - 基本每天都有更新大量从未使用过的手机小号
 - 建议在短信验证码接收成功后再购买手机号
+- 更新： 已经上线实名卡号和虚拟卡号，种类齐全，正式运营了，
+- 付费的国内手机验证码平台每日更新号多，目前可以注册礼橙专车，拼多多，UBER优步，欧了约车，SoulAPP，58到家等大多数网站，可以接码成功后再付款购买号码
 
 2025 Recommended Paid SMS Activation Platforms in China:  
 [Quick Registration Link for the Latest SMS Activation Platform](https://h5.haozhuma.cn/reg.html?action=azaszlbmzlas)
