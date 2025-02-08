@@ -26,7 +26,7 @@ IPv4 1个 ｜ IPv6 1个
 
 下单链接：https://akile.io/shop/server?type=traffic&areaId=7&nodeId=18&planId=887&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583
 
-#### 购买VPS后设置DNS解锁：
+购买VPS后设置DNS解锁：
 【流媒体解锁dns设置】
 Default: 154.83.83.83
 HK: 154.83.83.84
